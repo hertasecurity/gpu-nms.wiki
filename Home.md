@@ -38,7 +38,7 @@ Finally, execute the **drawrectangles** script to generate a PNG file (**oscarsd
 
 ## Troubleshooting / FAQ
 
-**Q:** The test application execution returns an empty `output.txt` file, and displays the message `Detections after NMS: 0` even though I provided a valid `detections.txt` input file. What am I doing wrong?
+**Q:** The test application execution displays the message `CUDA Error: no kernel image is available for execution on the device`. What am I doing wrong?
 
 **A:** This issue arises when the CUDA kernels have been compiled for an architecture that do not match the GPU in which the test application is executed. Please, update the **SM_ARCH** and **GPU_ARCH** variables in the Makefile with the _sm_XX_ and _compute_XX_ architecture matching your GPU platform. Finally, recompile the code and execute again the test application.
 
