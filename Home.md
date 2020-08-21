@@ -11,7 +11,7 @@ After having updated the Makefile, you can now compile and execute a test applic
 `$ make`
 
 ```gcc -I/usr/local/cuda/include -onmstest.o -c nmstest.c
-nvcc -o nms.o -c nms.cu -O3 -gencode=arch=compute_75,code=sm_75 -gencode=arch=compute_75,code=sm_75
+nvcc -o nms.o -c nms.cu -O3 -gencode=arch=compute_75,code=sm_75
 gcc -I/usr/local/cuda/include -onmstest nmstest.o nms.o -L/usr/local/cuda/lib64 -lcudart -lcuda
 ```
 
